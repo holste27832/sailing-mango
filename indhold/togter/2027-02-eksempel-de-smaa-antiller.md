@@ -1,8 +1,8 @@
 ---
 titel: Togt 5 - Den dominikanske republik og ABC-øerne
 omraade: Caribien
-start: 2027-05-20
-slut: 2027-06-23
+start: 2027-05-16
+slut: 2027-07-18
 fra: Den Dominikanske Republik
 til: ABC-øerne
 status: Ledige pladser
