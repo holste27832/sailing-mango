@@ -42,7 +42,12 @@ team:
         - titel: Erfaring
           tekst: 3 måneder som gast på en Elan 432 i Asien 9 måneder som skipper på en Columbia 451 i Fransk Polynesien Deckhand på en 34 meter Benetti Oasis superyacht i Middelhavet Chase boat skipper på en Anvera 42 i Middelhavet. Jeg har sejlet cirka 7.000 sømil i alt.
         - titel: Certifikater
-          tekst: '*Yachtskipper 3, * STCW Basic Safety Training, *RYA Powerboat Level II , *RYA Vandscootercertifikat,* PADI Advanced Open Water'
+          tekst: |-
+            - Yachtskipper 3
+            - STCW Basic Safety Training
+            - RYA Powerboat Level II
+            - RYA Vandscootercertifikat
+            - PADI Advanced Open Water
         - titel: Interesser
           tekst: Video og redigering - for nogle år siden drev jeg en hobbyvirksomhed med en kammerat, hvor vi lavede valgvideoer til politikere. I dag har havet overtaget min passion. Jeg elsker at dykke, stå på wakeboard og sejle, og næste mål er at lære at surfe.
         - titel: Fun fact
@@ -53,9 +58,23 @@ team:
       tekst: Jeg har stort set sejlet, siden jeg blev født, da min familie altid har brugt mange weekender og ferier på vandet. Jeg er vokset op med sejlads og interessen for livet på vandet er kun vokset for mig. Derudover har jeg følgende erfaringer...
       fakta:
         - titel: Erfaring
-          tekst: '* 4 år på en Bavaria Cruiser 42 i weekender og ferier i Danmark * 1 år på J/70’ere i Aarhus Sejlklub, aftener og i weekender * 1 måned på en 40 fods katamaran i Filippinerne * 8 måneder som skipper på en Beneteau 50 fra 2007 i Fransk Polynesien med 6-8 gaster + 2 besætningsmedlemmer. Jeg har cirka 5.000-6.000 sømil og 1.500 timer i logbogen.'
+          tekst: |-
+            - 4 år på en Bavaria Cruiser 42 i weekender og ferier i Danmark
+            - 1 år på J/70’ere i Aarhus Sejlklub, aftener og i weekender
+            - 1 måned på en 40 fods katamaran i Filippinerne
+            - 8 måneder som skipper på en Beneteau 50 fra 2007 i Fransk Polynesien med 6-8 gaster + 2 besætningsmedlemmer
+
+            Jeg har cirka 5.000-6.000 sømil og 1.500 timer i logbogen.
         - titel: Certifikater
-          tekst: '* Duelighedsbevis * CEPT Short Range Certificate (SRC) * Kursus i søsikkerhed * Sønæringsbevis * STCW Basic Safety Training     * Med tilføjelserne;     * Crowd Management Training     * Marine Evacuation System (MES) Training     * Awareness Training'
+          tekst: |-
+            - Duelighedsbevis
+            - CEPT Short Range Certificate (SRC)
+            - Kursus i søsikkerhed
+            - Sønæringsbevis
+            - STCW Basic Safety Training med tilføjelserne:
+              - Crowd Management Training
+              - Marine Evacuation System (MES) Training
+              - Awareness Training
         - titel: Interesser
           tekst: Surfing (Wingfoil, windsurfing og alt det kan trækkes bag en båd)  Dykning, fridykning og harpunering  Mango projektet kan vidst godt tælle som en af mine største interesser eftersom jeg de sidste 5 år siden 2021 har været i gang med forberedelser til eventyret. Også før jeg begyndte at sejle flere steder i verden har jeg undersøgt og lært utroligt meget - det har været en fornøjelse de sidste par år at kunne bruge den viden i praksis ude på havet.
         - titel: Fun fact

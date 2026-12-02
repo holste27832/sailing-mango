@@ -255,7 +255,7 @@ collections:
                     summary: "{{titel}}"
                     fields:
                       - { name: titel, label: Titel, widget: string }
-                      - { name: tekst, label: Tekst, widget: string }
+                      - { name: tekst, label: Tekst, widget: markdown, buttons: [bold, italic, link, bulleted-list], editor_components: [], hint: "Brug punktliste-knappen til fx certifikater" }
 
       # ---------------------------------------------------------- BLIV GAST
       - name: blivgast

@@ -34,7 +34,7 @@ permalink: /om-os/
             {% if p.tekst %}<div class="prose">{{ p.tekst | md | safe }}</div>{% endif %}
             {% if p.fakta.length %}
               <dl class="person__facts">
-                {% for f in p.fakta %}<div><dt>{{ f.titel }}</dt><dd>{{ f.tekst }}</dd></div>{% endfor %}
+                {% for f in p.fakta %}<div><dt>{{ f.titel }}</dt><dd>{{ f.tekst | md | safe }}</dd></div>{% endfor %}
               </dl>
             {% endif %}
           </div>
