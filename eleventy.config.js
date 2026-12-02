@@ -46,6 +46,8 @@ export default function (eleventyConfig) {
   eleventyConfig.addGlobalData("omos", () => readYaml("om-os.yml"));
   eleventyConfig.addGlobalData("blivgast", () => readYaml("bliv-gast.yml"));
   eleventyConfig.addGlobalData("togter", readTogter);
+  // Versionsnummer til CSS/JS, så browsere henter nye filer efter hver udgivelse
+  eleventyConfig.addGlobalData("buildVersion", () => Date.now().toString(36));
   eleventyConfig.addWatchTarget(`./${INDHOLD}/`);
 
   // Billeder/video uploadet via redigeringsværktøjet
