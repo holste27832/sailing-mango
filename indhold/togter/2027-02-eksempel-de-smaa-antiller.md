@@ -1,5 +1,5 @@
 ---
-titel: Togt 5 - Den dominikanske republik og ABC-øerne
+titel: Togt 5 - De Britiske Jomfruøer og ABC-øerne
 omraade: Caribien
 start: 2027-05-16
 slut: 2027-07-18
