@@ -3,8 +3,8 @@ titel: Togt 4 - Nordøstcaribien og Centralcaribien
 omraade: Caribien
 start: 2027-03-31
 slut: 2027-05-02
-fra: De Britiske Jomfruøer (BVI)
-til: Den Dominikanske Republik
+fra: Guadalupe
+til: De Britiske Jomfruøer (BVI)
 status: Ledige pladser
 pladser: 6
 billede: /billeder/palmer.jpg
