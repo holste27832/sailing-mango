@@ -4,7 +4,7 @@ omraade: Caribien
 start: 2027-02-25
 slut: 2027-03-25
 fra: Martinique
-til: Antigua
+til: Guadalupe
 status: Ledige pladser
 pladser: 6
 billede: /billeder/strand-trae.jpg
