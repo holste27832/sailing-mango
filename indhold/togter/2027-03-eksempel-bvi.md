@@ -4,12 +4,12 @@ omraade: Caribien
 start: 2027-02-25
 slut: 2027-03-25
 fra: Martinique
-til: De Britiske Jomfruøer
+til: Antigua
 status: Ledige pladser
 pladser: 6
 billede: /billeder/strand-trae.jpg
 video: ''
-kort_beskrivelse: Mange destinationer, mange ankerbugter og masser af tid i vandet.
+kort_beskrivelse: På togt 3 får vi oplevet flere forskellige øer i det østlige Caribien og skal se mange ankerbugter, besøge mange snorkelsteder og opleve de forskellige kulturer selvom der geografisk ikke er langt mellem øerne.
 vis: true
 ---
 
