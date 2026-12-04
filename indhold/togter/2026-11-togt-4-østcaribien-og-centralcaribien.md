@@ -1,5 +1,5 @@
 ---
-titel: Togt 4 - Nordøstcaribien og Centralcaribien
+titel: Togt 4 - Nordøstcaribien
 omraade: Caribien
 start: 2027-03-31
 slut: 2027-05-02
