@@ -9,7 +9,7 @@ status: Ledige pladser
 pladser: 6
 billede: /billeder/palmer.jpg
 video: ''
-kort_beskrivelse: Vi starter på de britiske jomfruøer med caribisk øhop, snorkling og smukke bugter. Herfra bevæger vi os vestpå mod Den Dominikanske Republik, hvor vi kan opleve tropisk natur, vandfald, jungle og de lange strande.
+kort_beskrivelse: Vi starter på Guadalupe og fortsætter caribisk øhop, snorkling og smukke bugter. Herfra bevæger vi os vestpå mod De Britiske Jomfruøer, hvor vi kan opleve tropisk natur, blåt vand, lokale oplevelser på land.
 vis: true
 ---
 
