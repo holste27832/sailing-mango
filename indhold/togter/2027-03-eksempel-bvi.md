@@ -9,7 +9,7 @@ status: Ledige pladser
 pladser: 6
 billede: /billeder/strand-trae.jpg
 video: ''
-kort_beskrivelse: På togt 3 får vi oplevet flere forskellige øer i det østlige Caribien og skal se mange ankerbugter, besøge mange snorkelsteder og opleve de forskellige kulturer selvom der geografisk ikke er langt mellem øerne.
+kort_beskrivelse: På togt 3 får vi oplevet flere forskellige øer i det østlige Caribien og skal se mange ankerbugter, besøge mange snorkelsteder og opleve de kulturelle forskelle trods at der geografisk ikke er langt mellem øerne.
 vis: true
 ---
 
