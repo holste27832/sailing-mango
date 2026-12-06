@@ -6,7 +6,7 @@ slut: 2027-05-02
 fra: Guadalupe
 til: De Britiske Jomfruøer (BVI)
 status: Ledige pladser
-pladser: 6
+pladser: 4
 billede: /billeder/palmer.jpg
 video: ''
 kort_beskrivelse: Vi starter på Guadalupe og fortsætter caribisk øhop, snorkling og smukke bugter. Herfra bevæger vi os vestpå mod De Britiske Jomfruøer, hvor vi kan opleve tropisk natur, blåt vand, lokale oplevelser på land.
