@@ -5,7 +5,7 @@ start: 2027-02-25
 slut: 2027-03-25
 fra: Martinique
 til: Guadalupe
-status: Ledige pladser
+status: Få pladser tilbage
 pladser: 3
 billede: /billeder/strand-trae.jpg
 video: ''
