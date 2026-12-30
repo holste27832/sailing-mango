@@ -4,7 +4,7 @@ omraade: Caribien
 start: 2027-05-16
 slut: 2027-07-18
 fra: De Britiske Jomfruøer (BVI)
-til: ABC-øerne
+til: Curaçao
 status: Ledige pladser
 pladser: 5
 billede: /billeder/IMG_6886.JPG
